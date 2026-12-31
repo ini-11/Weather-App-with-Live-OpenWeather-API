@@ -1,0 +1,1 @@
+The OpenWeather API key is stored in a local .env file and loaded with python-dotenv. The .env file is listed in .gitignore, so it is not committed to GitHub. Only .env.example with a placeholder is shared. The real key is never included in source code, README files, screenshots, or the public repository.
